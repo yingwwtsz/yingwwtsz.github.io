@@ -1,4 +1,6 @@
-url: "/#experience"
+main:
+  - title: "Experience"
+    url: "/#experience"
   - title: "Projects"
     url: "/#projects"
   - title: "Leadership"
