@@ -1,9 +1,9 @@
-main:
-  - title: "Experience"
-    url: /posts/
-  - title: "Project"
-    url: /categories/
-  - title: "Extracurricular activities"
-    url: /tags/
+url: "/#experience"
+  - title: "Projects"
+    url: "/#projects"
+  - title: "Leadership"
+    url: "/#leadership"
+  - title: "Skills"
+    url: "/#skills"
   - title: "Contact"
-    url: /about/
+    url: "/#contact"
